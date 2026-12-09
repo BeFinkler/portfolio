@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bernardo Finkler — Desenvolvedor Full-Stack</title>
+<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor full-stack estudante, em preto, vermelho e creme, com tipografia grande e animações ao rolar a página. Mostra um projeto de hackathon sobre coleta de dados ambientais, dois sistemas completos, hackathons, eventos, linha do tempo, stack e contato.">
+<meta name="description" content="Bernardo Finkler, desenvolvedor full-stack em formação no CIMOL (Taquara/RS). DadoCerto, Sistema de Satisfação Hospitalar, COMPY, hackathons e eventos.">
+<meta name="theme-color" content="#0D0D0D">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Bernardo Finkler — Desenvolvedor Full-Stack">
+<meta property="og:description" content="DadoCerto (Hackathon ESG Now 2026), Sistema de Satisfação Hospitalar, COMPY e mais. Flutter, React, Node.js e TypeScript.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Lato:wght@400;700;900&family=Mrs+Saint+Delafield&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="img/perfil-pb.webp">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__top"><span class="k">Portfólio · 2026</span><span class="k">Taquara/RS</span></div>
+  <div class="loader__name d">Bernardo<br><span>Finkler</span></div>
+  <div class="loader__foot"><span class="loader__count d" id="loaderCount">0</span><span class="loader__bar"><i id="loaderBar"></i></span></div>
+</div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><em></em></span></div>
+
+<header class="nav" id="nav">
+  <a class="nav__logo d" href="#topo" aria-label="Bernardo Finkler, voltar ao topo">Bernardo Finkler</a>
+  <nav class="nav__links" aria-label="Seções">
+    <a href="#sobre"><span>01</span>Sobre</a>
+    <a href="#dadocerto"><span>02</span>DadoCerto</a>
+    <a href="#projetos"><span>03</span>Projetos</a>
+    <a href="#hackathons"><span>04</span>Hackathons</a>
+    <a href="#eventos"><span>05</span>Eventos</a>
+    <a href="#contato"><span>08</span>Contato</a>
+  </nav>
+  <a class="btn btn--red btn--sm magnetic nav__cv" href="docs/curriculo-bernardo-finkler.pdf" download>Currículo ↓</a>
+  <button class="nav__toggle" id="menuBtn" aria-expanded="false" aria-controls="menu"><span>Menu</span><i></i></button>
+</header>
+
+<div class="menu" id="menu" inert aria-hidden="true">
+  <nav aria-label="Menu">
+    <a href="#sobre"><span>01</span>Sobre</a>
+    <a href="#dadocerto"><span>02</span>DadoCerto</a>
+    <a href="#projetos"><span>03</span>Projetos</a>
+    <a href="#hackathons"><span>04</span>Hackathons</a>
+    <a href="#eventos"><span>05</span>Eventos</a>
+    <a href="#jornada"><span>06</span>Jornada</a>
+    <a href="#stack"><span>07</span>Stack</a>
+    <a href="#contato"><span>08</span>Contato</a>
+  </nav>
+  <a class="btn btn--black" href="docs/curriculo-bernardo-finkler.pdf" download>Baixar currículo ↓</a>
+</div>
+
+<main id="conteudo">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="topo">
+  <div class="hero__bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="hero__grid"></span></div>
+  <div class="wrap hero__inner">
+    <div class="hero__meta intro" style="--d:.05s"><span class="pill pill--live"><i></i>Aberto a estágio</span><span class="k muted">Portfólio — 2026</span></div>
+    <h1 class="hero__title">
+      <span class="line"><span class="d hero__l1 intro-up" style="--d:.1s">Desenvolvedor</span></span>
+      <span class="line"><span class="d hero__l2 intro-up" style="--d:.22s">Full-Stack</span></span>
+      <span class="sig hero__sig" style="--d:.75s">Bernardo Finkler</span>
+    </h1>
+    <div class="hero__photo" data-speed="-0.08">
+      <span class="hero__circle intro-scale" style="--d:.3s"></span>
+      <img class="intro-rise" style="--d:.4s" src="img/perfil-pb.webp" alt="Retrato de Bernardo Finkler em preto e branco" width="858" height="1098" fetchpriority="high">
+    </div>
+    <div class="hero__copy intro" style="--d:.9s">
+      <p>Estudante do 3º ano do Técnico em Informática no CIMOL. Construo produtos completos — do app mobile ao sistema de uma fundação hospitalar — com Flutter, React, Node.js e TypeScript, sempre com testes e CI.</p>
+      <div class="btns">
+        <a class="btn btn--cream magnetic" href="#dadocerto">Ver projetos →</a>
+        <a class="btn btn--ghost magnetic" href="docs/curriculo-bernardo-finkler.pdf" download>Baixar currículo</a>
+      </div>
+    </div>
+    <a class="badge intro" style="--d:1.1s" href="#sobre" aria-label="Rolar para a seção Sobre">
+      <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ" textLength="486" lengthAdjust="spacing">Role para ver • Portfólio 2026 • </textPath></text></svg>
+      <span>↓</span>
+    </a>
+  </div>
+  <div class="wrap hero__foot intro" style="--d:1.15s">
+    <a href="https://github.com/BeFinkler" target="_blank" rel="noopener">github.com/BeFinkler</a>
+    <a href="https://www.linkedin.com/in/bernardo-pedroso-finkler-b86424440" target="_blank" rel="noopener">linkedin.com/in/bernardo-pedroso-finkler</a>
+    <a href="mailto:finklerbernardo@gmail.com">finklerbernardo@gmail.com</a>
+    <span>Taquara/RS — Brasil</span>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__row marquee__row--red" data-marquee="1"><div class="marquee__track d">
+    <span>Flutter</span><b>✱</b><span>React</span><b>✱</b><span>Node.js</span><b>✱</b><span>TypeScript</span><b>✱</b><span>PostgreSQL</span><b>✱</b><span>Firebase</span><b>✱</b><span>Prisma</span><b>✱</b><span>Docker</span><b>✱</b>
+  </div></div>
+  <div class="marquee__row marquee__row--outline" data-marquee="-1"><div class="marquee__track d">
+    <span>DadoCerto</span><b>✱</b><span>Hackathon ESG Now 2026</span><b>✱</b><span>HackaTime 2026</span><b>✱</b><span>17ª FEINTEC</span><b>✱</b><span>Gramado Summit</span><b>✱</b><span>Taquara Summit</span><b>✱</b>
+  </div></div>
+</div>
+
+<!-- ============ SOBRE ============ -->
+<section class="sec sec--cream sobre" id="sobre">
+  <span class="watermark d" aria-hidden="true" data-drift="-0.15">Sobre</span>
+  <div class="wrap">
+    <div class="sec-head" data-reveal><span class="k red-deep">01 — Sobre mim</span><span class="rule"></span></div>
+    <div class="sobre__grid">
+      <div class="sobre__left">
+        <h2 class="d sobre__title"><span class="line"><span data-reveal="up">Sobre</span></span><span class="line"><span class="red-deep" data-reveal="up" style="--d:.1s">mim</span></span></h2>
+        <figure class="photo photo--tall" data-reveal="clip">
+          <div class="photo__inner" data-speed="0.06"><img src="img/hackatime-foco.webp" alt="Bernardo concentrado durante o HackaTime 2026" width="1067" height="1600" loading="lazy" decoding="async"></div>
+          <figcaption>HackaTime 2026 · FACCAT</figcaption>
+        </figure>
+      </div>
+      <div class="sobre__right">
+        <p class="sobre__lead" data-scrub>Aprendo construindo coisas que alguém vai usar. Comecei em 2025 com HTML e CSS; em 2026 já entregava sistemas completos para usuários reais e levava ideias ao palco de hackathons.</p>
+        <p class="sobre__text" data-reveal>Meu TCC, o COMPY, é um app Android feito em dupla. O sistema de satisfação da Fundação Hospitalar Dr. Oswaldo Diesel foi do zero ao MVP em quatro semanas. No Hackathon ESG Now, construí o protótipo do DadoCerto em um dia. Gosto da parte que ninguém vê: regras de segurança, testes, deploy e a documentação que explica o porquê de cada decisão.</p>
+        <ol class="principles">
+          <li data-reveal><span class="d">01</span><div><h3>Testes antes do “pronto”</h3><p>Vitest, Playwright e regras do Firestore no emulador. O CI roda em todo Pull Request.</p></div></li>
+          <li data-reveal style="--d:.06s"><span class="d">02</span><div><h3>Decisões documentadas</h3><p>Tickets, registros de cada entrega e ADRs: quem chega depois entende o motivo.</p></div></li>
+          <li data-reveal style="--d:.12s"><span class="d">03</span><div><h3>Entrega em fatias</h3><p>Uma branch por funcionalidade, Conventional Commits e Pull Requests revisados.</p></div></li>
+          <li data-reveal style="--d:.18s"><span class="d">04</span><div><h3>IA como ferramenta</h3><p>Claude Code guiado por especificação, sempre com revisão humana e testes.</p></div></li>
+        </ol>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat" data-reveal><span class="d" data-count="1800" data-prefix="+">+1.800</span><p>testes automatizados nos projetos em que atuei</p></div>
+      <div class="stat" data-reveal style="--d:.08s"><span class="d" data-count="170" data-suffix="+">170+</span><p>commits meus em projetos de equipe</p></div>
+      <div class="stat" data-reveal style="--d:.16s"><span class="d" data-count="3">3</span><p>hackathons e feiras em 2026</p></div>
+      <div class="stat" data-reveal style="--d:.24s"><span class="d" data-count="1">1</span><p>sistema entregue a um cliente real: uma fundação hospitalar</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DADOCERTO ============ -->
+<section class="sec dc" id="dadocerto" aria-labelledby="dc-title">
+  <div class="dc__bg" aria-hidden="true"><span class="glow g1"></span><span class="glow g2"></span><span class="dots"></span></div>
+  <div class="wrap">
+    <div class="sec-head" data-reveal><span class="k red">02 — Projeto especial</span><span class="rule"></span><span class="star k">★ Destaque</span></div>
+    <div class="dc__intro">
+      <div>
+        <p class="k dc__event" data-reveal>Hackathon Ecovalor · ESG Now 2026 — Desafio 1 · Sustentabilidade</p>
+        <h2 class="d dc__title" id="dc-title"><span class="line"><span data-reveal="up">Dado</span></span><span class="line"><span class="red" data-reveal="up" style="--d:.12s">Certo</span></span></h2>
+      </div>
+      <div class="dc__lead">
+        <p class="dc__sub" data-reveal>Central de coleta e conferência de dados ambientais.</p>
+        <p data-reveal style="--d:.06s">O desafio era fazer o dado ambiental chegar certo na primeira vez. Hoje ele chega por e-mail, WhatsApp e planilha, e só é conferido em janeiro, quando já não dá para agir. No DadoCerto, a fábrica envia, o sistema confere na hora e a equipe valida com o documento na mão.</p>
+        <div class="tags" data-reveal style="--d:.12s"><span class="pill">Equipe de 6</span><span class="pill">Informática + Meio Ambiente</span><span class="pill">Protótipo navegável</span><span class="pill">Pitch para a banca</span></div>
+        <div class="btns" data-reveal style="--d:.18s">
+          <a class="btn btn--red magnetic" href="dadocerto/index.html" target="_blank" rel="noopener">Abrir o protótipo ↗</a>
+          <a class="btn btn--ghost magnetic" href="#dc-pitch">Ver o pitch ↓</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="dc__problem">
+      <h3 class="k muted" data-reveal>O que encontramos na planilha do cliente <span>(Vale Sul Calçados, empresa fictícia do kit do desafio)</span></h3>
+      <div class="facts">
+        <div class="fact" data-reveal><span class="d" data-count="120">120</span><p>linhas de dados de janeiro a outubro, e a conta fechava certinho</p></div>
+        <div class="fact" data-reveal style="--d:.06s"><span class="d" data-count="8">8</span><p>problemas escondidos: unidade trocada, valor de memória, “a confirmar” no lugar do número, envio duplicado</p></div>
+        <div class="fact" data-reveal style="--d:.12s"><span class="d" data-count="0">0</span><p>documentos anexados aos 120 dados</p></div>
+        <div class="fact" data-reveal style="--d:.18s"><span class="d" data-count="40" data-suffix="%">40%</span><p>dos envios no prazo, com atraso de até 92 dias</p></div>
+        <div class="fact fact--alert" data-reveal style="--d:.24s"><span class="d" data-count="6.2" data-decimals="1" data-suffix="%">6,2%</span><p>das emissões do ano vieram de um vazamento de gás em setembro, que só apareceria em janeiro</p></div>
+      </div>
+    </div>
+
+    <div class="dc__story">
+      <div class="dc__steps">
+        <article class="step is-on" data-step="0">
+          <span class="step__n d">01</span>
+          <h3>A fábrica envia em poucos minutos</h3>
+          <p>Cada fábrica tem o seu link. Quem já tem planilha só importa; o MWh vira kWh sozinho, e um valor com a unidade trocada gera um aviso na hora, antes do envio. Dá para enviar parcial: o que falta fica marcado como pendente.</p>
+          <img class="step__img" src="img/dadocerto-portal.webp" alt="Portal da fábrica de Igrejinha no DadoCerto, com o envio de dados de novembro" width="1600" height="1000" loading="lazy" decoding="async">
+        </article>
+        <article class="step" data-step="1">
+          <span class="step__n d">02</span>
+          <h3>A equipe vê tudo num painel</h3>
+          <p>Quanto dos dados já está pronto para o cálculo, o que precisa de ação, os envios no prazo e o atraso de cada fábrica, com responsável e canal.</p>
+          <img class="step__img" src="img/dadocerto-visao.webp" alt="Visão geral do DadoCerto com 92% dos dados prontos para o cálculo" width="1600" height="1000" loading="lazy" decoding="async">
+        </article>
+        <article class="step" data-step="2">
+          <span class="step__n d">03</span>
+          <h3>Toda pendência tem dono</h3>
+          <p>Erro, dado que não chegou, documento faltando ou variação sem explicação. Cada pendência diz com quem está, e a cobrança sai com um clique.</p>
+          <img class="step__img" src="img/dadocerto-pendencias.webp" alt="Lista de pendências do DadoCerto, com fábrica, fonte, situação e responsável" width="1600" height="1000" loading="lazy" decoding="async">
+        </article>
+        <article class="step" data-step="3">
+          <span class="step__n d">04</span>
+          <h3>Regras de quem entende</h3>
+          <p>Meio Ambiente define o que é dado confiável; o sistema só aplica. São quatro checagens: unidade, faixa, documento e explicação. A faixa é medida sobre a mediana dos últimos meses, considerando férias e inverno, para não dar alarme falso.</p>
+          <img class="step__img" src="img/dadocerto-regras.webp" alt="Tela de regras de conferência do DadoCerto" width="1600" height="1000" loading="lazy" decoding="async">
+        </article>
+        <article class="step" data-step="4">
+          <span class="step__n d">05</span>
+          <h3>Relatório todo dia 20</h3>
+          <p>A diretoria recebe as emissões acumuladas e os alertas do mês. O vazamento de Parobé aparece agora, não em janeiro.</p>
+          <img class="step__img" src="img/dadocerto-relatorio.webp" alt="Relatório do cliente no DadoCerto com 556 toneladas de CO2 equivalente de janeiro a outubro" width="1600" height="1000" loading="lazy" decoding="async">
+        </article>
+      </div>
+      <div class="dc__screen">
+        <a class="browser" href="dadocerto/index.html" target="_blank" rel="noopener" data-cursor="Abrir" aria-label="Abrir o protótipo do DadoCerto">
+          <div class="browser__bar"><i></i><i></i><i></i><span>DadoCerto · Coleta de dados ambientais</span></div>
+          <div class="browser__view">
+            <img class="shot is-on" data-shot="0" src="img/dadocerto-portal.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+            <img class="shot" data-shot="1" src="img/dadocerto-visao.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+            <img class="shot" data-shot="2" src="img/dadocerto-pendencias.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+            <img class="shot" data-shot="3" src="img/dadocerto-regras.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+            <img class="shot" data-shot="4" src="img/dadocerto-relatorio.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+          </div>
+        </a>
+        <div class="dc__dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+
+    <div class="dc__cards">
+      <div class="card" data-reveal>
+        <h3 class="k red">Metas propostas</h3>
+        <div class="goal"><p>Envios no prazo</p><div class="goal__v"><span>40%</span><b>→</b><strong class="d">90%</strong></div><div class="goal__bar"><i style="--from:40%;--to:90%"></i></div></div>
+        <div class="goal"><p>Dados com documento</p><div class="goal__v"><span>0%</span><b>→</b><strong class="d">100%</strong></div><div class="goal__bar"><i style="--from:0%;--to:100%"></i></div></div>
+        <div class="goal"><p>Correções no fechamento anual</p><div class="goal__v"><span>8</span><b>→</b><strong class="d">0</strong></div></div>
+      </div>
+      <div class="card" data-reveal style="--d:.08s">
+        <h3 class="k red">Decisões que foram nossas</h3>
+        <ul class="list">
+          <li>Medir a faixa de 30% sobre a mediana, com férias e inverno.</li>
+          <li>Não confundir consumo zero com dado que não chegou: o formulário pergunta “não houve consumo”, “não se aplica” ou “ainda não tenho o dado”.</li>
+          <li>Uma pessoa sempre confere o documento: um valor digitado como 65.098 kWh estava dentro do normal, mas a conta dizia 56.098.</li>
+        </ul>
+      </div>
+      <div class="card card--me" data-reveal style="--d:.16s">
+        <h3 class="k red">Minha parte</h3>
+        <p>Construí o protótipo: portal da fábrica, painel da equipe, pendências, regras de conferência e relatório do cliente, num único arquivo HTML que roda sem servidor. A IA ajudou a ler o kit, mapear as anomalias e escrever o código; as decisões foram do time.</p>
+        <p class="k muted">HTML · CSS · JavaScript · Claude Code</p>
+      </div>
+    </div>
+
+    <div class="dc__pitch" id="dc-pitch">
+      <figure class="photo photo--wide" data-reveal="clip">
+        <div class="photo__inner" data-speed="0.05"><img src="img/esg-pitch.webp" alt="Equipe do DadoCerto ao lado do slide de abertura do pitch" width="1600" height="1200" loading="lazy" decoding="async"></div>
+        <figcaption>O pitch: 7 minutos de apresentação e 3 de perguntas da banca.</figcaption>
+      </figure>
+      <figure class="photo photo--tall" data-reveal="clip" style="--d:.1s">
+        <div class="photo__inner" data-speed="0.05"><img src="img/esg-premiacao.webp" alt="Equipe do DadoCerto com os troféus do hackathon, ao lado da organização do ESG Now" width="1200" height="1600" loading="lazy" decoding="async"></div>
+        <figcaption>Equipe premiada no Hackathon Ecovalor · ESG Now 2026.</figcaption>
+      </figure>
+    </div>
+    <p class="credits" data-reveal>Equipe: Antonella Hanel, Bernardo Finkler, Estefanie Cardozo, Igor Morgenstern, José Brito e Sophia Renck.</p>
+  </div>
+</section>
+
+<!-- ============ PROJETOS ============ -->
+<section class="sec sec--black projetos" id="projetos">
+  <div class="wrap">
+    <div class="sec-head" data-reveal><span class="k red">03 — Mais projetos</span><span class="rule"></span></div>
+    <div class="projetos__head">
+      <h2 class="d projetos__title"><span class="line"><span data-reveal="up">Projetos</span></span></h2>
+      <p class="muted" data-reveal>Escolhidos entre 19 repositórios. Nos projetos de equipe, mostro com clareza qual foi a minha parte.</p>
+    </div>
+
+    <article class="proj proj--fhdod">
+      <div class="proj__head">
+        <span class="d proj__num" data-reveal>01</span>
+        <div>
+          <div class="tags" data-reveal><span class="pill pill--red">Cliente real</span><span class="pill">Em equipe</span><span class="pill">Nov–dez 2026</span></div>
+          <h3 class="d proj__title" data-reveal style="--d:.06s">Sistema de Satisfação Hospitalar</h3>
+          <p class="proj__desc" data-reveal style="--d:.12s">Pesquisa do paciente por QR Code e totem, painel de indicadores para a gestão e TV Wall na recepção da Fundação Hospitalar Dr. Oswaldo Diesel (FHDOD).</p>
+        </div>
+      </div>
+      <div class="collage">
+        <img class="collage__a" data-reveal="clip" data-speed="0.03" src="img/fhdod-painel.webp" alt="Painel da gestão com o NPS do período e o NPS por setor" width="1366" height="768" loading="lazy" decoding="async">
+        <img class="collage__b" data-reveal="clip" style="--d:.12s" data-speed="-0.06" src="img/fhdod-tv.webp" alt="TV Wall com o NPS dos últimos 30 dias" width="1600" height="900" loading="lazy" decoding="async">
+        <img class="collage__c" data-reveal="rise" style="--d:.24s" data-speed="-0.14" src="img/fhdod-pesquisa.webp" alt="Pesquisa no celular com rostinhos de 1 a 5" width="360" height="740" loading="lazy" decoding="async">
+      </div>
+      <div class="proj__cols">
+        <div data-reveal><p class="k red">O desafio</p><p>Trocar o formulário genérico que o hospital divulgava por uma pesquisa por setor, com indicadores para a gestão e sem expor os dados dos pacientes.</p></div>
+        <div data-reveal style="--d:.06s"><p class="k red">O que eu fiz</p><ul class="list"><li>Importação das escalas médicas, ligando cada avaliação ao plantão</li><li>Pesquisa geral com escolha de setores e QR Code</li><li>Motivo da nota baixa e gravação de cada resposta na hora</li><li>Acessibilidade com VLibras e TV Wall em três visões</li></ul></div>
+        <div data-reveal style="--d:.12s"><p class="k red">Em números</p>
+          <div class="nums"><div><span class="d">4 sem.</span><span>do zero ao MVP</span></div><div><span class="d">+900</span><span>testes com Vitest, CI em todo PR</span></div><div><span class="d">AES-256</span><span>telefone cifrado (LGPD)</span></div></div>
+        </div>
+      </div>
+      <div class="proj__foot" data-reveal>
+        <p class="k muted">TypeScript · React 19 · Node.js · Express 5 · Prisma · PostgreSQL · Tailwind · Docker</p>
+        <div class="btns"><a class="btn btn--red magnetic" href="https://fhdod-satisfacao.vercel.app" target="_blank" rel="noopener">Ver demo ↗</a><a class="btn btn--ghost magnetic" href="https://github.com/GabrielPittaBr/fhdod-satisfacao-api" target="_blank" rel="noopener">API ↗</a><a class="btn btn--ghost magnetic" href="https://github.com/GabrielPittaBr/fhdod-satisfacao-web" target="_blank" rel="noopener">Front-end ↗</a></div>
+      </div>
+    </article>
+
+    <article class="proj proj--compy">
+      <div class="compy__text">
+        <div class="compy__name"><span class="d proj__num" data-reveal>02</span><h3 class="d compy__title"><span class="line"><span data-reveal="up">Compy</span></span></h3></div>
+        <div class="tags" data-reveal><span class="pill">TCC</span><span class="pill">Dupla</span><span class="pill">Android · v1.1.0</span><span class="pill">17ª FEINTEC</span></div>
+        <p class="compy__claim" data-reveal>Encontre onde jogar e com quem jogar.</p>
+        <p data-reveal>Eventos esportivos de Taquara/RS num mapa, com vagas, chat em tempo real, avaliações e amizades.</p>
+        <div data-reveal><p class="k red">O que eu fiz</p><ul class="list"><li>Painel administrativo web (Flutter Web + Firebase Hosting) com Cloud Functions e App Check</li><li>Sistema de amizades, perfis públicos e edição de perfil</li><li>Locais esportivos em tempo real no mapa</li><li>Regras de segurança do Firestore testadas no emulador</li></ul></div>
+        <div class="trio" data-reveal>
+          <div><span class="d" data-count="546">546</span><p>testes no app</p></div>
+          <div><span class="d" data-count="219">219</span><p>casos de regras</p></div>
+          <div><span class="d" data-count="137">137</span><p>respostas na pesquisa de validação</p></div>
+        </div>
+        <p class="k muted" data-reveal>Flutter · Dart · Firebase · Riverpod · GoRouter · OpenStreetMap</p>
+        <div class="btns" data-reveal><a class="btn btn--red magnetic" href="https://github.com/GabrielPittaBr/compy/releases/latest" target="_blank" rel="noopener">Baixar APK ↗</a><a class="btn btn--ghost magnetic" href="https://github.com/GabrielPittaBr/compy" target="_blank" rel="noopener">Código ↗</a></div>
+      </div>
+      <div class="phones">
+        <span class="phones__circle" data-reveal="scale"></span>
+        <img class="phone phone--1" data-reveal="rise" style="--d:.1s" data-speed="-0.05" src="img/compy-home.webp" alt="Tela inicial do COMPY" width="784" height="1600" loading="lazy" decoding="async">
+        <img class="phone phone--2" data-reveal="rise" style="--d:.2s" data-speed="-0.12" src="img/compy-mapa.webp" alt="Mapa de locais esportivos do COMPY" width="783" height="1600" loading="lazy" decoding="async">
+        <img class="phone phone--3" data-reveal="rise" style="--d:.3s" data-speed="-0.03" src="img/compy-eventos.webp" alt="Lista de eventos do COMPY" width="785" height="1600" loading="lazy" decoding="async">
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ HACKATHONS (rolagem horizontal) ============ -->
+<section class="sec hack" id="hackathons" aria-labelledby="hack-title">
+  <div class="hack__pin">
+    <div class="hack__track" id="hackTrack">
+      <div class="panel panel--intro">
+        <div class="sec-head"><span class="k">04 — Hackathons e feiras</span><span class="rule"></span></div>
+        <h2 class="d hack__title" id="hack-title">Sob pressão,<br>com prazo.</h2>
+        <p>Onde a ideia vira produto em poucas horas, em equipe e diante de uma banca.</p>
+        <p class="hack__hint k" aria-hidden="true">Continue rolando <b>→</b></p>
+      </div>
+
+      <article class="panel panel--event">
+        <div class="ev__photos ev__photos--3">
+          <img class="ev__a" src="img/hackatime-palco.webp" alt="Equipe de Bernardo apresentando no palco da FACCAT no HackaTime 2026" width="1800" height="1200" loading="lazy" decoding="async">
+          <img class="ev__b" src="img/hackatime-equipe.webp" alt="Equipe trabalhando em roda com notebooks durante o HackaTime 2026" width="1800" height="1200" loading="lazy" decoding="async">
+        </div>
+        <div class="ev__text">
+          <span class="pill">3–4 jul 2026 · FACCAT, Taquara/RS</span>
+          <h3 class="d">HackaTime 2026</h3>
+          <p>Maratona de inovação na FACCAT. Em equipe de seis, saímos do problema para a solução e terminamos com o pitch no palco, diante da banca.</p>
+          <p class="k ev__tag">Ideia → protótipo → pitch</p>
+        </div>
+      </article>
+
+      <article class="panel panel--event">
+        <div class="ev__photos">
+          <img class="ev__a ev__a--tall" src="img/esg-premiacao.webp" alt="Equipe do DadoCerto com os troféus do Hackathon Ecovalor ESG Now 2026" width="1200" height="1600" loading="lazy" decoding="async">
+          <img class="ev__b" src="img/esg-pitch.webp" alt="Equipe ao lado do slide de abertura do DadoCerto" width="1600" height="1200" loading="lazy" decoding="async">
+        </div>
+        <div class="ev__text">
+          <span class="pill">Dez 2026 · Desafio 1 · Sustentabilidade</span>
+          <h3 class="d">Hackathon ESG Now</h3>
+          <p>Hackathon Ecovalor · ESG Now 2026. Criamos o DadoCerto, uma central de coleta e conferência de dados ambientais, e defendemos a solução num pitch de 7 minutos.</p>
+          <a class="btn btn--cream btn--sm magnetic" href="#dadocerto">Ver o DadoCerto ↑</a>
+        </div>
+      </article>
+
+      <article class="panel panel--event">
+        <div class="ev__photos ev__photos--1">
+          <img class="ev__a" src="img/feintec-compy.webp" alt="Bernardo e seu colega no estande do COMPY na 17ª FEINTEC" width="1282" height="956" loading="lazy" decoding="async">
+        </div>
+        <div class="ev__text">
+          <span class="pill">Nov 2026 · CIMOL</span>
+          <h3 class="d">17ª FEINTEC</h3>
+          <p>Feira de Inovação Tecnológica do CIMOL. Apresentamos o COMPY no estande, com o app rodando e o resultado da pesquisa de validação com 137 respostas.</p>
+          <a class="btn btn--cream btn--sm magnetic" href="#projetos">Ver o COMPY ↑</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVENTOS ============ -->
+<section class="sec sec--cream eventos" id="eventos">
+  <span class="watermark d" aria-hidden="true" data-drift="0.12">Eventos</span>
+  <div class="wrap">
+    <div class="sec-head" data-reveal><span class="k red-deep">05 — Eventos que participei</span><span class="rule"></span></div>
+    <div class="eventos__head">
+      <h2 class="d eventos__title"><span class="line"><span data-reveal="up">Fora da</span></span><span class="line"><span class="red-deep" data-reveal="up" style="--d:.1s">sala de aula</span></span></h2>
+      <p data-reveal>Palestras, startups e gente que constrói. Vou a eventos de inovação para ver de perto o que o mercado está fazendo e conversar com quem está do outro lado.</p>
+    </div>
+    <div class="badges">
+      <article class="badge-card" data-reveal="drop">
+        <span class="badge-card__strap" aria-hidden="true"></span>
+        <div class="badge-card__body">
+          <span class="badge-card__hole" aria-hidden="true"></span>
+          <div class="badge-card__photo"><img src="img/gramado-summit.webp" alt="Bernardo e uma amiga em frente ao painel do Gramado Summit" width="960" height="1280" loading="lazy" decoding="async"></div>
+          <div class="badge-card__info">
+            <span class="k red-deep">Participante · Gramado/RS</span>
+            <h3 class="d">Gramado Summit</h3>
+            <p>Um dos maiores eventos de inovação e empreendedorismo do país: palestras, startups e conexões com o ecossistema de tecnologia gaúcho.</p>
+          </div>
+        </div>
+      </article>
+      <article class="badge-card" data-reveal="drop" style="--d:.15s">
+        <span class="badge-card__strap" aria-hidden="true"></span>
+        <div class="badge-card__body">
+          <span class="badge-card__hole" aria-hidden="true"></span>
+          <div class="badge-card__photo"><img src="img/taquara-summit.webp" alt="Bernardo e uma amiga em frente ao painel do Taquara Summit" width="900" height="1600" loading="lazy" decoding="async"></div>
+          <div class="badge-card__info">
+            <span class="k red-deep">Participante · Taquara/RS</span>
+            <h3 class="d">Taquara Summit</h3>
+            <p>Evento de inovação e negócios na minha cidade, que reúne empresas, empreendedores e estudantes do Vale do Paranhana.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="eventos__also" data-reveal>Também no currículo: <a href="#hackathons">HackaTime 2026, Hackathon ESG Now 2026 e 17ª FEINTEC</a>.</p>
+  </div>
+</section>
+
+<!-- ============ JORNADA ============ -->
+<section class="sec sec--black jornada" id="jornada">
+  <div class="wrap">
+    <div class="sec-head" data-reveal><span class="k red">06 — Jornada</span><span class="rule"></span></div>
+    <h2 class="d jornada__title"><span class="line"><span data-reveal="up">De HTML a</span></span><span class="line"><span class="red" data-reveal="up" style="--d:.1s">sistemas completos</span></span><span class="line"><span data-reveal="up" style="--d:.2s">em 20 meses</span></span></h2>
+    <div class="tl" id="timeline">
+      <span class="tl__line" aria-hidden="true"><i id="tlFill"></i></span>
+      <div class="tl__year d" data-reveal>2025</div>
+      <div class="tl__item l" data-reveal><p class="k red">Abril</p><h3>Primeiros sites</h3><p>HTML e CSS na prática, página por página.</p></div>
+      <div class="tl__item r" data-reveal><p class="k red">Julho</p><h3>Site Camisas BR</h3><p>E-commerce estático com catálogo, carrinho e rastreio de pedido.</p></div>
+      <div class="tl__year d" data-reveal>2026</div>
+      <div class="tl__item l" data-reveal><p class="k red">Maio</p><h3>API de Vendas</h3><p>Primeira API REST, com JWT e Swagger.</p></div>
+      <div class="tl__item r" data-reveal><p class="k red">Julho</p><h3>HackaTime 2026</h3><p>Maratona de inovação na FACCAT: ideia, protótipo e pitch no palco.</p></div>
+      <div class="tl__item l" data-reveal><p class="k red">Agosto</p><h3>COMPY v0.1</h3><p>Primeira versão do app do TCC.</p></div>
+      <div class="tl__item r" data-reveal><p class="k red">Setembro</p><h3>Primeiros sistemas sozinho</h3><p>Chamados e eventos com API REST, autenticação, testes E2E e proteção contra CSRF.</p></div>
+      <div class="tl__item l" data-reveal><p class="k red">Novembro</p><h3>COMPY v1.0 e FEINTEC</h3><p>Lançamento do app e a 17ª Feira de Inovação Tecnológica do CIMOL.</p></div>
+      <div class="tl__item r" data-reveal><p class="k red">Dezembro</p><h3>FHDOD</h3><p>MVP entregue à fundação hospitalar.</p></div>
+      <div class="tl__item l tl__item--hot" data-reveal><p class="k red">Dezembro</p><h3>Hackathon ESG Now · DadoCerto</h3><p>Protótipo de coleta e conferência de dados ambientais, construído e apresentado no mesmo dia.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STACK ============ -->
+<section class="sec sec--cream stack" id="stack">
+  <div class="wrap">
+    <div class="sec-head" data-reveal><span class="k red-deep">07 — Stack</span><span class="rule"></span></div>
+    <h2 class="d stack__title"><span class="line"><span data-reveal="up">Ferramentas que</span></span><span class="line"><span class="red-deep" data-reveal="up" style="--d:.1s">uso de verdade</span></span></h2>
+    <div class="stack__grid">
+      <div data-reveal><h3 class="d">Front-end</h3><ul><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>TanStack Query</li></ul></div>
+      <div data-reveal style="--d:.06s"><h3 class="d">Mobile</h3><ul><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>GoRouter</li><li>flutter_map</li></ul></div>
+      <div data-reveal style="--d:.12s"><h3 class="d">Back-end e dados</h3><ul><li>Node.js e Express</li><li>Prisma e Zod</li><li>PostgreSQL</li><li>MySQL</li><li>Firebase</li></ul></div>
+      <div data-reveal style="--d:.18s"><h3 class="d">Qualidade</h3><ul><li>Vitest e Playwright</li><li>GitHub Actions</li><li>Docker</li><li>Vercel e Render</li><li>Git com PRs</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section class="sec sec--black contato" id="contato">
+  <div class="contato__glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sec-head" data-reveal><span class="k red">08 — Contato</span><span class="rule"></span></div>
+    <h2 class="contato__title">
+      <span class="line"><span class="d" data-reveal="up">Vamos</span></span>
+      <span class="line"><span class="d red" data-reveal="up" style="--d:.1s">conversar?</span></span>
+      <span class="sig contato__sig" data-reveal="sign">Bernardo Finkler</span>
+    </h2>
+    <div class="contato__row">
+      <div class="contato__mail" data-reveal>
+        <p class="muted">Estou procurando um estágio em desenvolvimento. Respondo rápido por e-mail e pelo LinkedIn.</p>
+        <a class="contato__email" href="mailto:finklerbernardo@gmail.com">finklerbernardo@gmail.com</a>
+        <button class="copy" id="copyMail" type="button" data-mail="finklerbernardo@gmail.com">Copiar e-mail</button>
+      </div>
+      <div class="btns" data-reveal style="--d:.08s">
+        <a class="btn btn--red magnetic" href="https://www.linkedin.com/in/bernardo-pedroso-finkler-b86424440" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn--ghost magnetic" href="https://github.com/BeFinkler" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn btn--ghost magnetic" href="docs/curriculo-bernardo-finkler.pdf" download>Currículo ↓</a>
+      </div>
+    </div>
+  </div>
+  <footer class="wrap foot">
+    <span>© <span id="year">2026</span> Bernardo Pedroso Finkler</span>
+    <span>Taquara/RS — Brasil</span>
+    <span>Desenhado e desenvolvido por mim</span>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </footer>
+</section>
+
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>
