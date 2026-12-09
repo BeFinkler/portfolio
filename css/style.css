@@ -38,6 +38,8 @@ button{font:inherit}
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid transparent;font:900 14px/1 Lato,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;overflow:hidden;isolation:isolate;cursor:pointer;transition:color .35s var(--ease),border-color .35s,translate .6s var(--out)}
 .btn::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;transform:translateY(101%);transition:transform .5s var(--out)}
 .btn:hover::before,.btn:focus-visible::before{transform:none}
+.i{flex:none;width:1.15em;height:1.15em;margin:-.2em -.2em -.2em -.15em;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s var(--out)}
+.btn:hover .i-ext,.btn:focus-visible .i-ext{transform:translate(2px,-2px)}.btn:hover .i-down,.btn:focus-visible .i-down{transform:translateY(2px)}.btn:hover .i-right,.btn:focus-visible .i-right{transform:translateX(3px)}.btn:hover .i-up,.btn:focus-visible .i-up{transform:translateY(-2px)}
 .btn--red{background:var(--red);color:var(--black)}.btn--red::before{background:var(--cream)}
 .btn--cream{background:var(--cream);color:var(--black)}.btn--cream::before{background:var(--red)}
 .btn--black{background:var(--black);color:var(--cream)}.btn--black::before{background:var(--cream)}.btn--black:hover{color:var(--black)}
